@@ -78,4 +78,7 @@ console.log(
     "; დღის დრო: " +
     TODPrompt
 );
+
 console.log(handleTicket(agePrompt, moviePrompt, TODPrompt));
+const outputText = document.getElementById("outputText");
+outputText.textContent = handleTicket(agePrompt, moviePrompt, TODPrompt);
